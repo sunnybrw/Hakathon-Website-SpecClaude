@@ -1,0 +1,175 @@
+# Content API Contract for AI Humanoid Robotics Book
+
+## Overview
+This contract defines the interface for content management and potential interactive features for the AI Humanoid Robotics book. Since this is primarily a static documentation site using Docusaurus, the contract focuses on potential extensions for interactive features, content management, or progress tracking.
+
+## Base URL
+```
+https://api.ai-humanoid-robotics-book.com/v1
+```
+
+## Endpoints
+
+### GET /content/chapters
+Retrieve a list of all chapters in the book.
+
+**Request:**
+```
+GET /content/chapters
+Accept: application/json
+```
+
+**Response:**
+```
+Status: 200 OK
+Content-Type: application/json
+
+{
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Introduction to AI Humanoid Robotics",
+      "description": "Learn the basics of AI humanoid robotics",
+      "order": 1,
+      "lessonCount": 3,
+      "learningObjectives": [
+        "Understand fundamental concepts",
+        "Identify key components",
+        "Explore practical applications"
+      ]
+    }
+  ]
+}
+```
+
+### GET /content/chapters/{chapterId}
+Retrieve details of a specific chapter.
+
+**Request:**
+```
+GET /content/chapters/{chapterId}
+Accept: application/json
+```
+
+**Response:**
+```
+Status: 200 OK
+Content-Type: application/json
+
+{
+  "id": "chapter-1",
+  "title": "Introduction to AI Humanoid Robotics",
+  "description": "Learn the basics of AI humanoid robotics",
+  "lessons": [
+    {
+      "id": "lesson-1-1",
+      "title": "Fundamentals of AI",
+      "summary": "Basic concepts of artificial intelligence",
+      "order": 1
+    }
+  ]
+}
+```
+
+### GET /content/lessons/{lessonId}
+Retrieve content of a specific lesson.
+
+**Request:**
+```
+GET /content/lessons/{lessonId}
+Accept: application/json
+```
+
+**Response:**
+```
+Status: 200 OK
+Content-Type: application/json
+
+{
+  "id": "lesson-1-1",
+  "title": "Fundamentals of AI",
+  "introduction": "Introduction content...",
+  "concepts": "Theoretical concepts explained...",
+  "handsOnActivities": [
+    {
+      "id": "activity-1",
+      "title": "Simple AI Exercise",
+      "description": "Step-by-step instructions...",
+      "steps": ["Step 1", "Step 2"],
+      "expectedResults": "Expected outcome..."
+    }
+  ],
+  "codeExamples": [
+    {
+      "id": "code-1",
+      "title": "Hello World AI",
+      "language": "python",
+      "code": "print('Hello AI World')",
+      "explanation": "Basic AI program..."
+    }
+  ],
+  "keyTakeaways": ["Key point 1", "Key point 2"]
+}
+```
+
+### POST /progress/track
+Record user progress through the book.
+
+**Request:**
+```
+POST /progress/track
+Content-Type: application/json
+Accept: application/json
+
+{
+  "userId": "user-123",
+  "lessonId": "lesson-1-1",
+  "completed": true,
+  "timeSpent": 1200,
+  "notes": "Found this lesson particularly challenging"
+}
+```
+
+**Response:**
+```
+Status: 200 OK
+Content-Type: application/json
+
+{
+  "status": "progress recorded",
+  "progressPercentage": 15.5
+}
+```
+
+## Error Responses
+All endpoints may return the following error responses:
+
+**400 Bad Request:**
+```
+{
+  "error": "invalid_request",
+  "message": "The request was malformed or missing required parameters"
+}
+```
+
+**404 Not Found:**
+```
+{
+  "error": "not_found",
+  "message": "The requested resource does not exist"
+}
+```
+
+**500 Internal Server Error:**
+```
+{
+  "error": "server_error",
+  "message": "An unexpected error occurred on the server"
+}
+```
+
+## Authentication
+Some endpoints may require authentication using Bearer tokens:
+```
+Authorization: Bearer {access_token}
+```

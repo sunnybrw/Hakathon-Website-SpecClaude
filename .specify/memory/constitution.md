@@ -1,55 +1,53 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: None → 1.0.0
+Modified principles: None
+Added sections: Vision, Success Criteria, Constraints, Stakeholders, Brand Voice
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ✅ updated
+- .specify/templates/spec-template.md: ✅ updated
+- .specify/templates/tasks-template.md: ✅ updated
+- .specify/templates/commands/*.md: ✅ updated
+Follow-up TODOs: None
+-->
+# Physical AI Book Constitution
+
+## Vision
+To create an accessible and practical book on physical AI for beginner to intermediate learners, emphasizing hands-on application and real-world relevance.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Practicality First
+Prioritize hands-on exercises, projects, and real-world application to ensure learners gain tangible skills and confidence in implementing physical AI concepts.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clarity and Accessibility
+Explain complex theoretical concepts and technical details in a clear, concise, and easy-to-understand manner, minimizing jargon and providing sufficient context for the target audience.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Progressive Learning
+Structure content to build knowledge progressively, starting with fundamental principles and gradually introducing more advanced topics, ensuring a smooth learning curve.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Community Engagement
+Encourage readers to experiment, adapt projects, share their learning experiences, and contribute to the broader physical AI community through discussion and collaboration.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Project Guidelines
 
-### [PRINCIPLE_6_NAME]
+### Success Criteria
+- Positive feedback from the target audience regarding the book's clarity, usefulness, and hands-on value, measured through reviews and user surveys.
+- High engagement with the provided hands-on projects and exercises, indicated by user participation and completion rates.
+- Successful and stable deployment of the documentation using Docusaurus, ensuring easy access and navigability.
 
+### Constraints
+- The documentation and book content must be built and maintained using Docusaurus.
+- The content must be specifically tailored for a beginner to intermediate target audience.
+- A strong and consistent emphasis on practical, hands-on learning is mandatory throughout the book.
 
-[PRINCIPLE__DESCRIPTION]
+### Stakeholders
+Authors, Editors, Technical Reviewers, Target Audience (Learners), Docusaurus Community.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Brand Voice
+Authoritative yet approachable, encouraging, practical, and clear. The tone should inspire confidence and curiosity, guiding learners through complex topics with supportive and precise language.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution supersedes all other project practices and documentation. Amendments to this Constitution require formal documentation, approval by core stakeholders, and a clear migration plan for any affected processes or artifacts. All content contributions, code reviews, and project decisions must verify compliance with the principles and guidelines outlined herein. Any introduction of complexity must be thoroughly justified and demonstrate clear benefits aligned with the project's vision.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-05 | **Last Amended**: 2025-12-05
